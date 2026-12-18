@@ -17,7 +17,7 @@
     "skipLibCheck": true,
     "allowJs": true,
     "isolatedModules": true,
-    "types": ["jest", "node"],
+    "types": ["vitest/globals", "node"],
     "rootDir": ".",
     "noEmit": true
   },
