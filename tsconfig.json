@@ -17,6 +17,8 @@
     "skipLibCheck": true,
     "allowJs": true,
     "isolatedModules": true,
+    "types": ["jest", "node"],
+    "rootDir": ".",
     "noEmit": true
   },
   "include": ["src", "*.mts", "*.ts"]
