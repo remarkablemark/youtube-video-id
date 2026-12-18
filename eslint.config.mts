@@ -36,7 +36,7 @@ export default defineConfig([
   },
 
   {
-    files: ['src/**/*.ts', 'eslint.config.mts', 'jest.config.ts'],
+    files: ['src/**/*.ts', 'eslint.config.mts', 'vitest.config.mts'],
 
     extends: [
       tseslint.configs.strictTypeChecked,
