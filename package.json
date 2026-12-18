@@ -1,6 +1,6 @@
 {
   "name": "youtube-video-id",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Extracts the YouTube video ID from a URL or string.",
   "author": "Mark <mark@remarkablemark.org> (https://remarkablemark.org)",
   "main": "./dist/index.cjs",
