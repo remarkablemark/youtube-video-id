@@ -5,6 +5,7 @@
 [![NPM version](https://img.shields.io/npm/v/youtube-video-id.svg)](https://www.npmjs.com/package/youtube-video-id)
 [![build](https://github.com/remarkablemark/youtube-video-id/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablemark/youtube-video-id/actions/workflows/build.yml)
 [![codecov](https://codecov.io/gh/remarkablemark/youtube-video-id/graph/badge.svg?token=PQL6PG63WG)](https://codecov.io/gh/remarkablemark/youtube-video-id)
+[![NPM downloads](https://img.shields.io/npm/dm/youtube-video-id)](https://b.remarkabl.org/youtube-video-id)
 
 📺 Extract the YouTube video ID from a string or URL:
 
