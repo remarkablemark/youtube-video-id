@@ -21,7 +21,7 @@ export default function YouTubeVideoId(url: string): string {
     throw new TypeError('First argument must be a string');
   }
 
-  const match = url.match(regex);
+  const match = regex.exec(url);
 
   if (match?.length && match[2]) {
     return match[2];

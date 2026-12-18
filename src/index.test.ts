@@ -2,7 +2,7 @@ import YouTubeVideoId from './index';
 
 describe('YouTubeVideoId', function () {
   describe('error', () => {
-    it.each([undefined, null, {}, [], 0, 1, () => {}, new Date()])(
+    it.each([undefined, null, {}, [], 0, 1, true, false, () => {}, new Date()])(
       'throws if the first argument is %p',
       (value) => {
         expect(() => {
