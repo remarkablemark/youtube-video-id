@@ -2,6 +2,7 @@ import YouTubeVideoId from './index';
 
 describe('YouTubeVideoId', function () {
   describe('error', () => {
+    // eslint-disable-next-line @typescript-eslint/no-empty-function
     it.each([undefined, null, {}, [], 0, 1, true, false, () => {}, new Date()])(
       'throws if the first argument is %p',
       (value) => {

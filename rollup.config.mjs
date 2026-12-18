@@ -14,7 +14,8 @@ const config = (minify = false) => ({
     typescript({
       declaration: false,
       declarationMap: false,
-      module: 'esnext',
+      module: 'node16',
+      moduleResolution: 'node16',
       compilerOptions: {
         outDir: 'dist',
       },
