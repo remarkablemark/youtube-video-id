@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.6](https://github.com/remarkablemark/youtube-video-id/compare/v1.0.5...v1.0.6) (2026-12-18)
+
+### Build System
+
+- migrate build from rollup to tsdown ([#716](https://github.com/remarkablemark/youtube-video-id/issues/716)) ([fb1bbb6](https://github.com/remarkablemark/youtube-video-id/commit/fb1bbb614843745cba2dd74e083d371aeaff5e20))
+
 ## [1.0.5](https://github.com/remarkablemark/youtube-video-id/compare/v1.0.4...v1.0.5) (2025-09-19)
 
 ### Miscellaneous Chores
