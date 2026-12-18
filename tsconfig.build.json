@@ -4,7 +4,8 @@
     "declaration": true,
     "declarationMap": true,
     "sourceMap": true,
-    "outDir": "cjs",
+    "rootDir": "./src",
+    "outDir": "./cjs",
     "noEmit": false
   },
   "include": ["src"],
