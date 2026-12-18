@@ -2,22 +2,9 @@
   "compilerOptions": {
     "target": "es2020",
     "module": "node16",
-    "moduleResolution": "node16",
-    "declaration": true,
-    "declarationMap": true,
-    "sourceMap": true,
-    "outDir": "cjs",
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "strict": true,
-    "noImplicitAny": true,
-    "strictNullChecks": true,
-    "strictFunctionTypes": true,
-    "strictBindCallApply": true,
-    "strictPropertyInitialization": true,
-    "noImplicitThis": true,
-    "useUnknownInCatchVariables": true,
-    "alwaysStrict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "exactOptionalPropertyTypes": true,
@@ -29,8 +16,8 @@
     "allowUnusedLabels": true,
     "skipLibCheck": true,
     "allowJs": true,
-    "isolatedModules": true
+    "isolatedModules": true,
+    "noEmit": true
   },
-  "include": ["src", "eslint.config.mts", "jest.config.ts"],
-  "exclude": ["node_modules"]
+  "include": ["src", "*.mts", "*.ts"]
 }
