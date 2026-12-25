@@ -52,7 +52,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
     "tsdown": "0.23.11",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "typescript-eslint": "8.77.0",
     "vitest": "5.1.2"
   },
