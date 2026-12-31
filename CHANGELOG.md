@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/remarkablemark/youtube-video-id/compare/v1.0.6...v1.0.7) (2026-12-31)
+
+
+### Bug Fixes
+
+* **index:** handle query params before `v` and reject overlong IDs ([#727](https://github.com/remarkablemark/youtube-video-id/issues/727)) ([0a77c87](https://github.com/remarkablemark/youtube-video-id/commit/0a77c87d6ed7f954ac9a4ffeb6ecd36406212212))
+
 ## [1.0.6](https://github.com/remarkablemark/youtube-video-id/compare/v1.0.5...v1.0.6) (2026-12-18)
 
 ### Build System
